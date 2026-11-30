@@ -538,5 +538,77 @@
     "tag": "#jærsk",
     "kilde": "https://snl.no/dialekter_i_Rogaland",
     "status": "planlagt"
+  },
+  {
+    "id": "031-aksltann",
+    "date": "2026-12-08",
+    "ord": "aksltånn",
+    "landsdel": "Sørlandet",
+    "valg": [
+      "Skulderblad",
+      "Jeksel",
+      "Hjørnetann"
+    ],
+    "riktig": 1,
+    "betyr": "jeksel, kinntann",
+    "eksempel": "«Tannlægen trækte ud ei aksltånn.»",
+    "dialekt": "sørlandsk (Vennesla)",
+    "tag": "#sørlandsk",
+    "kilde": "https://www.vennesla.kommune.no/_f/p1/i346bf021-9e00-4696-acf8-98b7d16d3d4f/venneslamalet_til_web_ordliste-1.pdf",
+    "status": "planlagt"
+  },
+  {
+    "id": "032-lessen",
+    "date": "2026-12-10",
+    "ord": "lessen",
+    "landsdel": "Nord-Norge",
+    "valg": [
+      "Engstelig",
+      "Sulten",
+      "Glemsk"
+    ],
+    "riktig": 0,
+    "betyr": "engstelig",
+    "eksempel": "«Æ blei lessen da båten ikkje kom.»",
+    "dialekt": "nordnorsk",
+    "tag": "#nordnorsk",
+    "kilde": "https://snl.no/nordnorsk",
+    "status": "planlagt"
+  },
+  {
+    "id": "033-herre",
+    "date": "2026-12-11",
+    "ord": "herre",
+    "landsdel": "Trøndelag",
+    "valg": [
+      "Hver",
+      "Ingen",
+      "Denne, dette"
+    ],
+    "riktig": 2,
+    "betyr": "denne, dette",
+    "eksempel": "«Herre e itj så lett, sjø.»",
+    "dialekt": "trøndersk",
+    "tag": "#trøndersk",
+    "kilde": "https://www.ntnu.edu/now2/9/9x",
+    "status": "planlagt"
+  },
+  {
+    "id": "034-bel",
+    "date": "2026-12-13",
+    "ord": "bel",
+    "landsdel": "Gudbrandsdalen",
+    "valg": [
+      "Bjelke",
+      "Stund",
+      "Bekk"
+    ],
+    "riktig": 1,
+    "betyr": "stund",
+    "eksempel": "«Kvil deg ein bel.»",
+    "dialekt": "gudbrandsdalsk",
+    "tag": "#gudbrandsdalen",
+    "kilde": "https://snl.no/dialekter_i_Gudbrandsdalen",
+    "status": "planlagt"
   }
 ]
