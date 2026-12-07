@@ -610,5 +610,95 @@
     "tag": "#gudbrandsdalen",
     "kilde": "https://snl.no/dialekter_i_Gudbrandsdalen",
     "status": "planlagt"
+  },
+  {
+    "id": "035-kleimet",
+    "date": "2026-12-14",
+    "ord": "kleimet",
+    "landsdel": "Bergen",
+    "valg": [
+      "Klistrete",
+      "Klumsete",
+      "Kjedelig"
+    ],
+    "riktig": 0,
+    "betyr": "klistrete, klebrig, svett",
+    "eksempel": "«Hendene mine e helt kleimet etter sukkerspinnet.»",
+    "dialekt": "bergensk",
+    "tag": "#bergensk",
+    "kilde": "https://www.bergen.kommune.no/omkommunen/fakta-om-bergen/kuriosa/ka-betyr-det-for-nokke",
+    "status": "planlagt"
+  },
+  {
+    "id": "036-besnegen",
+    "date": "2026-12-16",
+    "ord": "besnegen",
+    "landsdel": "Sørlandet",
+    "valg": [
+      "Sjenert",
+      "Utslitt",
+      "Skuffet"
+    ],
+    "riktig": 2,
+    "betyr": "skuffa, narra, sviken, lurt",
+    "eksempel": "«Æ va så besnegen etter kampen!»",
+    "dialekt": "sørlandsk (Vennesla)",
+    "tag": "#sørlandsk",
+    "kilde": "https://www.vennesla.kommune.no/_f/p1/i346bf021-9e00-4696-acf8-98b7d16d3d4f/venneslamalet_til_web_ordliste-1.pdf",
+    "status": "planlagt"
+  },
+  {
+    "id": "037-alo",
+    "date": "2026-12-17",
+    "ord": "alo",
+    "landsdel": "Nord-Norge",
+    "valg": [
+      "Bråk",
+      "Tåke",
+      "Latskap"
+    ],
+    "riktig": 0,
+    "betyr": "bråk",
+    "eksempel": "«Ka e det for slags alo dåkker hold på me?»",
+    "dialekt": "nordnorsk",
+    "tag": "#nordnorsk",
+    "kilde": "https://snl.no/nordnorsk",
+    "status": "planlagt"
+  },
+  {
+    "id": "038-noyle",
+    "date": "2026-12-19",
+    "ord": "nøyle",
+    "landsdel": "Trøndelag",
+    "valg": [
+      "Nål",
+      "Knapp",
+      "Nøkkel"
+    ],
+    "riktig": 2,
+    "betyr": "nøkkel",
+    "eksempel": "«Æ har itj nøyle te døra.»",
+    "dialekt": "trondheimsdialekten",
+    "tag": "#trøndersk",
+    "kilde": "https://snl.no/Trondheim_bymål",
+    "status": "planlagt"
+  },
+  {
+    "id": "039-novo",
+    "date": "2026-12-20",
+    "ord": "nòvò",
+    "landsdel": "Østerdalen",
+    "valg": [
+      "Nese",
+      "Neve",
+      "Nakke"
+    ],
+    "riktig": 1,
+    "betyr": "neve",
+    "eksempel": "«Ta nòvò ut tå lomma!»",
+    "dialekt": "østerdalsk",
+    "tag": "#østerdalen",
+    "kilde": "https://snl.no/dialekter_i_Østerdalen",
+    "status": "planlagt"
   }
 ]
