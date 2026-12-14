@@ -700,5 +700,95 @@
     "tag": "#østerdalen",
     "kilde": "https://snl.no/dialekter_i_Østerdalen",
     "status": "planlagt"
+  },
+  {
+    "id": "040-glohoppe",
+    "date": "2026-12-22",
+    "ord": "glohoppe",
+    "landsdel": "Sunnmøre",
+    "valg": [
+      "Ildrake",
+      "Vedkurv",
+      "Liten stekt brødkake"
+    ],
+    "riktig": 2,
+    "betyr": "lita flat kake av restar av brøddeig, steikt på vedomnen",
+    "eksempel": "«Mor steikte ei glohoppe på òmnen.»",
+    "dialekt": "sunnmørsk",
+    "tag": "#sunnmørsk",
+    "kilde": "https://lokalhistoriewiki.no/wiki/Lokale_ord_og_utrykk_(Volda_kommune)",
+    "status": "planlagt"
+  },
+  {
+    "id": "041-krakseli",
+    "date": "2026-12-23",
+    "ord": "krækseli",
+    "landsdel": "Sørlandet",
+    "valg": [
+      "Ekkel",
+      "Knirkete",
+      "Nysgjerrig"
+    ],
+    "riktig": 0,
+    "betyr": "ekkel, motbydelig",
+    "eksempel": "«Romme va innmari krækseli.»",
+    "dialekt": "sørlandsk",
+    "tag": "#sørlandsk",
+    "kilde": "https://www.vennesla.kommune.no/_f/p1/i346bf021-9e00-4696-acf8-98b7d16d3d4f/venneslamalet_til_web_ordliste-1.pdf",
+    "status": "planlagt"
+  },
+  {
+    "id": "042-fjordraes",
+    "date": "2026-12-25",
+    "ord": "fjordræs",
+    "landsdel": "Nord-Norge",
+    "valg": [
+      "Isflak",
+      "Skarp landvind",
+      "Kappseilas"
+    ],
+    "riktig": 1,
+    "betyr": "skarp landvind, oftast frå aust, som blæs ut fjordane",
+    "eksempel": "«Æ fryse, det e skikkelig fjordræs i dag!»",
+    "dialekt": "nordnorsk",
+    "tag": "#nordnorsk",
+    "kilde": "https://tidsskrift.dk/lexn/article/download/151292/194166/334207",
+    "status": "planlagt"
+  },
+  {
+    "id": "043-stagga",
+    "date": "2026-12-26",
+    "ord": "ståggå",
+    "landsdel": "Trøndelag",
+    "valg": [
+      "Krakk",
+      "Stokk",
+      "Stige"
+    ],
+    "riktig": 2,
+    "betyr": "stige",
+    "eksempel": "«Kæm har tatt ståggån?»",
+    "dialekt": "trøndersk",
+    "tag": "#trøndersk",
+    "kilde": "https://snl.no/trøndersk",
+    "status": "planlagt"
+  },
+  {
+    "id": "044-fjodd",
+    "date": "2026-12-28",
+    "ord": "fjødd",
+    "landsdel": "Telemark",
+    "valg": [
+      "Fjell",
+      "Fjøs",
+      "Planke"
+    ],
+    "riktig": 0,
+    "betyr": "fjell",
+    "eksempel": "«Me gjekk på fjødd heile dagen.»",
+    "dialekt": "telemarksmål",
+    "tag": "#telemark",
+    "kilde": "https://snl.no/dialekter_i_Telemark",
+    "status": "planlagt"
   }
 ]
