@@ -790,5 +790,77 @@
     "tag": "#telemark",
     "kilde": "https://snl.no/dialekter_i_Telemark",
     "status": "planlagt"
+  },
+  {
+    "id": "045-mydla",
+    "date": "2026-12-29",
+    "ord": "mydlå",
+    "landsdel": "Stavanger",
+    "valg": [
+      "Mygg",
+      "Mellom",
+      "Mildt"
+    ],
+    "riktig": 1,
+    "betyr": "mellom",
+    "eksempel": "«Toget går mydlå Stavanger og Sandnes.»",
+    "dialekt": "stavangersk",
+    "tag": "#stavangersk",
+    "kilde": "https://snl.no/dialekter_i_Rogaland",
+    "status": "planlagt"
+  },
+  {
+    "id": "046-dabbe",
+    "date": "2027-01-01",
+    "ord": "dabbe",
+    "landsdel": "Sørlandet",
+    "valg": [
+      "Padde",
+      "Gryteklut",
+      "Sølepytt"
+    ],
+    "riktig": 2,
+    "betyr": "grunn liten pytt eller dam",
+    "eksempel": "«Ongane plaske i dabbane nå de reine.»",
+    "dialekt": "sørlandsk",
+    "tag": "#sørlandsk",
+    "kilde": "https://www.vennesla.kommune.no/_f/p1/i346bf021-9e00-4696-acf8-98b7d16d3d4f/venneslamalet_til_web_ordliste-1.pdf",
+    "status": "planlagt"
+  },
+  {
+    "id": "047-glaup",
+    "date": "2027-01-02",
+    "ord": "glaup",
+    "landsdel": "Nord-Norge",
+    "valg": [
+      "Storspiser",
+      "Skrythals",
+      "Luring"
+    ],
+    "riktig": 0,
+    "betyr": "storeter",
+    "eksempel": "«Han e en ordentlig glaup!»",
+    "dialekt": "nordnorsk",
+    "tag": "#nordnorsk",
+    "kilde": "https://nordnorsk.uit.no/ordlister/dialektord-fra-senja/",
+    "status": "planlagt"
+  },
+  {
+    "id": "048-hanat",
+    "date": "2027-01-04",
+    "ord": "hånat",
+    "landsdel": "Trøndelag",
+    "valg": [
+      "Hes",
+      "Tosket",
+      "Sjalu"
+    ],
+    "riktig": 1,
+    "betyr": "tosket",
+    "eksempel": "«Itj vær så hånat, da!»",
+    "dialekt": "trøndersk",
+    "tag": "#trøndersk",
+    "kilde": "https://snl.no/Trondheim_bymål",
+    "status": "planlagt"
   }
 ]
